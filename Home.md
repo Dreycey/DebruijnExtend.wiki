@@ -9,3 +9,6 @@ Custom input CSV data can be used within DebruijnExtend. This is a file associat
 ## [Different Input Options](https://github.com/Dreycey/DebruijnExtend/wiki/Input-Options)
 
 DebruijnExtend has several heuristics used when known kmers are encountered. For this reason there are several additional options for how DebruijnExtend will handle these situations (kmer KNN, clustered-kmer KNN, or recursive DebruijnExtend). 
+
+## [Implementation Details](https://github.com/Dreycey/DebruijnExtend/wiki/Implementation-Details)
+Quick information on the implementation can be found here. 
