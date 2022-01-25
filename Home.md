@@ -4,4 +4,8 @@ This wiki goes over more detailed concepts for using DebruijnExtend. Here you ca
 
 ## [Using Custom data](https://github.com/Dreycey/DebruijnExtend/wiki/Using-Custom-Data)
 
-Custom input CSV data can be used within DebruijnExtend
+Custom input CSV data can be used within DebruijnExtend. This is a file associating known protein primary sequences with given secondary structures. 
+
+## [Different Input Options](https://github.com/Dreycey/DebruijnExtend/wiki/Input-Options)
+
+DebruijnExtend has several heuristics used when known kmers are encountered. For this reason there are several additional options for how DebruijnExtend will handle these situations (kmer KNN, clustered-kmer KNN, or recursive DebruijnExtend). 
