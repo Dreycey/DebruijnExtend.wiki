@@ -1,5 +1,9 @@
 # Input Options
 
+There are 3 different approaches to finding previously unforseen kmers: 
+1. find closest using hamming distance [DEFAULT] 
+2. find closest pre-clustered centroid using hamming distance (using '--use_clusters' with hamming threshold)
+3. perform DebruijnExtend using smaller k values recursively (using `--recursive` flag)
 
 # Download Defualt files
 Use a tool, `gdown`, to retrieve the files. `gdown` is included in the conda file.
@@ -61,6 +65,23 @@ Python DebruijnExtend.py -i examples/gfp.fasta \
                          --use_clusters 3
 ```
 This creates a hash table of kmer size 6, if it doesn't exists. This hash table is then used to create the clusters with a hamming distance cut off of 3.
+
+### Using recursive DebruijnExtend
+
+```
+python3 DebruijnExtend.py -i examples/gfp.fasta \
+                         -o result.ss3 \
+                         -ht 6 \
+                         --recursive
+```
+Before running this command, you must have all kmer files below the specified k size. We recommend using the following first:
+```
+python3 DebruijnExtend.py -i examples/gfp.fasta -o result.ss3 -ht 3 --recursive;
+python3 DebruijnExtend.py -i examples/gfp.fasta -o result.ss3 -ht 4 --recursive;
+python3 DebruijnExtend.py -i examples/gfp.fasta -o result.ss3 -ht 5 --recursive;
+python3 DebruijnExtend.py -i examples/gfp.fasta -o result.ss3 -ht 6 --recursive;
+```
+**note**: this would allow for using recursive for k size 6.
 
 ### Creating new hash table (with new CSV)
 A new CSV for creating the hash table and clusters can be used, as long as a path is given:
