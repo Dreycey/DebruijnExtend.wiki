@@ -1,6 +1,11 @@
 # Input Options
 
 
+# Download Defualt files
+Use a tool, `gdown`, to retrieve the files. `gdown` is included in the conda file.
+```
+gdown --folder --id 1VJKvfBaNFQj0zXCwKDTKcBzkgRT26bz-
+```
 
 
 ## General Usage
